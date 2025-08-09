@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UG STORE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+     
+</head>
+<body>
+
+<h2><i class="fa-solid fa-crown"></i> 🦋⃟ᴠͥɪͣᴘͫ✮⃝𝄟≛⃝ 𝓚𝓲𝓷𝓰 𝒰𝔾𝄟 </h2>
+<div class="header">
+    <h2><i class="fa-solid fa-store"></i>Hello Sir, I am UG</h2>
+</div>
+<h3><i class="fa-solid fa-pen-to-square"></i> Input Section</h3>
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Rate</th>
+        <th>Q.N</th>
+        <th>Action</th>
+    </tr>
+    <tr>
+        <td><input type="text" id="name"></td>
+        <td><input type="number" id="rate"></td>
+        <td><input type="number" id="quantity"></td>
+        <td>
+            <button onclick="addItem()"><i class="fa-solid fa-plus"></i> Add</button>
+           
+        </td>
+    </tr>
+</table>
+
+<h3><i class="fa-solid fa-list"></i> Output List</h3>
+<table id="outputTable">
+    <tr>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Quantity</th>
+        <th>Total</th>
+        <th>Reset</th> <!-- Added column -->
+    </tr>
+</table>
+
+<h3 id="grandTotal"><i class="fa-solid fa-calculator"></i> Total: 0</h3>
+
+<div class="btn-section">
+    <button onclick="downloadPDF()"><i class="fa-solid fa-file-pdf"></i> PDF Download</button>
+    <button onclick="shareWhatsApp()"><i class="fa-brands fa-whatsapp"></i> Share WhatsApp</button>
+</div>
+
+<h3><i class="fa-solid fa-divide"></i>Price (Half & Double)</h3>
+<table>
+    <tr>
+        <th>Price</th>
+        <th>Half</th>
+        <th>Action</th>
+    </tr>
+    <tr>
+        <td><input type="number" id="halfPriceInput"></td>
+        <td id="halfPriceOutput">-</td>
+        <td>
+            <button onclick="calcHalfPrice()">Show Half</button>
+            <button onclick="resetHalfPrice()">Reset</button>
+        </td>
+    </tr>
+    <tr>
+        <th>Half</th>
+        <th>Double</th>
+        <th>Action</th>
+    </tr>
+    <tr>
+        <td><input type="number" id="doubleHalfInput"></td>
+        <td id="doubleHalfOutput">-</td>
+        <td>
+            <button onclick="calcDoubleHalf()">Show Double</button>
+            <button onclick="resetDoubleHalf()">Reset</button>
+        </td>
+    </tr>
+</table>
+
+
+<script src="java.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.28/jspdf.plugin.autotable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+
+</body>
+</html>
